@@ -595,3 +595,7 @@ html{background-color:#1D1D1F}
   .lp-hero-pos{font-size:12px;line-height:18px;letter-spacing:.06em;margin-bottom:14px}
   .lp-hero:has(.lp-hero-pos){padding-top:80px}
 }
+
+/* hero description under the headline */
+.lp-hero .lp-lead{max-width:720px;color:var(--muted);font-weight:400;margin-top:-13px;margin-bottom:40px}
+@media (max-width:767.98px){ .lp-hero .lp-lead{margin-top:-6px;margin-bottom:28px} }
