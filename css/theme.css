@@ -587,3 +587,11 @@ html:not(.lp-ready) .lp-menu{transition:none !important}
 /* loading curtain in the site's charcoal (same as the "Let's make it clear" panel), not pure black */
 .page-overlay .animate-box-bottom{background-color:#1D1D1F}
 html{background-color:#1D1D1F}
+
+/* professional positioning above the hero headline (hero top trimmed so the headline stays where it was) */
+.lp-hero-pos{display:block;font-size:16px;line-height:24px;letter-spacing:.08em;margin:0 0 20px}
+.lp-hero:has(.lp-hero-pos){padding-top:205px}
+@media (max-width:767.98px){
+  .lp-hero-pos{font-size:12px;line-height:18px;letter-spacing:.06em;margin-bottom:14px}
+  .lp-hero:has(.lp-hero-pos){padding-top:80px}
+}
