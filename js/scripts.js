@@ -1235,14 +1235,15 @@ Function Text Rotator: cycles the highlighted headline phrase
 		if( !el || !el.getAttribute('data-words') ) return;
 		if( window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches ) return;
 		var words = el.getAttribute('data-words').split('|'), i = 0;
+		var wordEl = el.querySelector('.lp-rotate-w') || el;   // the underline SVG sits next to the word
 		// Reserve the height of the longest phrase so the headline doesn't jump when a word wraps
 		var head = el.closest('h1,h2') || el.parentNode;
 		function reserve(){
 			if( !document.body.contains(el) ) { window.removeEventListener('resize', reserve); return; }
-			var cur = el.textContent, max = 0;
+			var cur = wordEl.textContent, max = 0;
 			head.style.minHeight = '';
-			words.forEach(function(w){ el.textContent = w; max = Math.max(max, head.offsetHeight); });
-			el.textContent = cur;
+			words.forEach(function(w){ wordEl.textContent = w; max = Math.max(max, head.offsetHeight); });
+			wordEl.textContent = cur;
 			head.style.minHeight = max + 'px';
 		}
 		reserve();
@@ -1255,8 +1256,10 @@ Function Text Rotator: cycles the highlighted headline phrase
 			el.classList.add('is-out');
 			setTimeout(function(){
 				i = (i + 1) % words.length;
-				el.textContent = words[i];
-				el.classList.remove('is-out');
+				wordEl.textContent = words[i];
+				el.classList.remove('is-out', 'ul-draw', 'ul-first');
+				void el.offsetWidth;   // restart the underline drawing
+				el.classList.add('ul-draw');
 			}, 450);
 		}, 2800);
 	}// End Text Rotator
