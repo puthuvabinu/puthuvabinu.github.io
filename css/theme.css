@@ -585,3 +585,13 @@ html{background-color:#1D1D1F}
 /* hero description under the headline */
 .lp-hero .lp-lead{max-width:720px;color:var(--muted);font-weight:400;margin-top:-13px;margin-bottom:40px}
 @media (max-width:767.98px){ .lp-hero .lp-lead{margin-top:-6px;margin-bottom:28px} }
+
+/* My approach: large editorial step numbers (01–04) */
+.lp-step{border-top-color:rgba(255,255,255,.28);padding-top:36px}
+.lp-step::before{font-size:44px;line-height:48px;font-weight:600;letter-spacing:-1px;margin-bottom:28px}
+.lp-step p{font-size:17px;line-height:28px;margin-top:12px}
+@media (max-width:767.98px){
+  .lp-step{padding-top:28px}
+  .lp-step::before{font-size:34px;line-height:40px;margin-bottom:18px}
+  .lp-step p{font-size:16px;line-height:26px}
+}
