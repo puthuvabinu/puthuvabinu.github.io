@@ -136,16 +136,6 @@ body:has(.lp) footer{padding:0 !important}
 .lp-stats li span{display:block;font-size:14px;line-height:24px;color:var(--ink)}
 
 /* ---------- services: 269 | 269 | 205 on an 856 column, rows 50px apart ---------- */
-.lp-services{margin-top:50px}
-.lp-services{margin-right:-24px}
-.lp-service{display:grid;grid-template-columns:4fr 5fr 3fr;padding-top:50px}
-.lp-service > *{padding-right:24px}
-.lp-service:first-child{padding-top:0}
-.lp-service .lp-h3{padding-right:72px}
-.lp-service .lp-body{max-width:calc((var(--w-sm) + 24px) * 4 / 12)}
-.lp-service ul{list-style:none;margin:0;padding:0}
-.lp-service li{position:relative;padding-left:16px;font-size:16px;line-height:26px;margin-bottom:8px;color:var(--ink)}
-.lp-service li::before{content:"";position:absolute;left:0;top:11px;width:5px;height:5px;border-radius:50%;background:var(--accent)}
 
 /* ---------- work: 3-up on a 1296 grid, 412x446 images, white panel inset 17px ---------- */
 .lp-work{display:grid;grid-template-columns:repeat(3,1fr);gap:40px 0;margin-top:50px}
@@ -326,10 +316,6 @@ body.lp-menu-open{overflow:hidden}
   .lp-stats{display:grid;grid-template-columns:1fr 1fr;gap:16px 20px}
   .lp-sec{padding:40px 0}
   .lp-dark{padding:80px 0}
-  .lp-service{grid-template-columns:1fr;gap:8px;padding-top:36px}
-  .lp-services{margin-right:0}
-  .lp-service > *{padding-right:0 !important}
-  .lp-service .lp-body{max-width:none}
   .lp-lead{max-width:none}
   .lp-work > .lp-card{margin:0}
   .lp-work,.lp-cos,.lp-steps,.lp-hls,.lp-quotes,.lp-inds{grid-template-columns:1fr}
