@@ -615,3 +615,6 @@ html{background-color:#1D1D1F}
   .lp-hero-split .lp-h1{font-size:32px;line-height:38px;letter-spacing:-1px}
   .lp-hero-photo{max-width:none;margin-top:36px}
 }
+
+/* hero sits closer to the header now that the portrait fills the row */
+@media (min-width:768px){ .lp-hero:has(.lp-hero-split){padding-top:150px} }
