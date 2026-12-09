@@ -625,3 +625,6 @@ html{background-color:#1D1D1F}
   .lp-ab-photo{margin:40px 0 0;width:100%;max-width:400px}
 }
 @media (max-width:767.98px){ .lp-cs-banner:has(.lp-ab-banner){padding-top:60px} .lp-ab-photo{max-width:none;margin-top:32px} }
+
+/* hero: keep "people" with the rotating word so the changing word never sits alone on its line */
+.lp-keep{white-space:nowrap}
